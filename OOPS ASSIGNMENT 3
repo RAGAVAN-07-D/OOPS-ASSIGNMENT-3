@@ -1,0 +1,21 @@
+class Pair<T, V> {
+    private T data;
+    private V value;
+
+    public Pair(T data, V value) {
+        this.data = data;
+        this.value = value;
+    }
+
+    public void printValues() {
+        System.out.println("Data: " + data);
+        System.out.println("Value: " + value);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Pair<Integer, String> p = new Pair<>(105, "ragav");
+        p.printValues();
+    }
+}
